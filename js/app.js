@@ -1,4 +1,3 @@
-<script>
   const canvas = document.getElementById("fondo-animado");
   const ctx = canvas.getContext("2d");
 
@@ -61,4 +60,3 @@
 
   ajustarTamaño();
   animar();
-</script>
