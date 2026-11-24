@@ -144,3 +144,36 @@ body {
     text-align: left;
   }
 }
+
+/* Lista de habilidades */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.skills-list span {
+  background-color: #334155;
+  color: #93c5fd;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 1px solid #475569;
+}
+
+.skills-list span:hover {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+/* Fondo de puntos animados */
+#fondo-animado {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
