@@ -1,107 +1,141 @@
 /* Plantilla básica de CV personal — Práctica 11 Git */
 
-*,
-*::before,
-*::after {
+
+/* Ajustes generales */
+* {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
-  color: #1a1a1a;
-  background: #f4f6f8;
+  color: #333;
+  background-color: #edf2ef;
 }
 
+/* Contenedor principal */
 .cv {
-  max-width: 720px;
-  margin: 2rem auto;
-  padding: 2rem;
-  background: #fff;
-  border-radius: 12px;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 35px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
 }
 
+/* Parte superior */
 .cv-header {
   display: flex;
-  gap: 1.5rem;
   align-items: flex-start;
-  margin-bottom: 2rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 2px solid #007854;
+  gap: 25px;
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #d5e5dc;
 }
 
 .cv-photo {
-  width: 140px;
-  height: 140px;
-  border-radius: 50%;
+  width: 145px;
+  height: 145px;
+  border-radius: 10px;
   object-fit: cover;
-  border: 3px solid #007854;
+  border: 3px solid #08764e;
   flex-shrink: 0;
 }
 
+.cv-intro {
+  flex: 1;
+}
+
 .cv-intro h1 {
-  margin: 0 0 0.25rem;
-  font-size: 1.75rem;
-  color: #005a3c;
+  margin: 0;
+  color: #08764e;
+  font-size: 28px;
 }
 
 .cv-role {
-  margin: 0 0 0.75rem;
-  font-size: 0.95rem;
-  color: #555;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  color: #777;
+  font-size: 15px;
 }
 
 .cv-bio {
-  margin: 0 0 0.75rem;
-  font-size: 0.95rem;
+  font-size: 14px;
+  text-align: justify;
+  margin-bottom: 15px;
 }
 
-.cv-email a {
-  color: #007854;
-  text-decoration: none;
-  font-weight: 600;
-}
-
-.cv-email a:hover {
-  text-decoration: underline;
-}
-
-.cv-section {
-  margin-bottom: 1.5rem;
-}
-
-.cv-section h2 {
-  margin: 0 0 0.5rem;
-  font-size: 1.1rem;
-  color: #005a3c;
-  border-bottom: 1px solid #e0e0e0;
-  padding-bottom: 0.25rem;
-}
-
-.cv-section ul {
-  margin: 0;
-  padding-left: 1.25rem;
-}
-
-.cv-section li {
-  margin-bottom: 0.35rem;
-}
-
-/* Botón de contacto (feature en rama experimental) */
+/* Botón de contacto */
 .btn-contact {
   display: inline-block;
-  margin-top: 0.5rem;
-  padding: 0.6rem 1.2rem;
-  background: #007854;
-  color: #fff !important;
-  text-decoration: none !important;
-  border-radius: 6px;
-  font-weight: 600;
-  transition: background 0.2s;
+  padding: 9px 18px;
+  background-color: #08764e;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background-color 0.2s;
 }
 
 .btn-contact:hover {
-  background: #005a3c;
+  background-color: #055536;
+}
+
+/* Secciones */
+.cv-section {
+  margin-bottom: 25px;
+}
+
+.cv-section h2 {
+  color: #08764e;
+  font-size: 20px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #d5e5dc;
+}
+
+/* Listas */
+.cv-section ul {
+  padding-left: 22px;
+  margin: 0;
+}
+
+.cv-section li {
+  margin-bottom: 10px;
+}
+
+.cv-section li::marker {
+  color: #08764e;
+}
+
+.cv-section li span {
+  display: block;
+  color: #777;
+  font-size: 14px;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 600px) {
+
+  .cv {
+    padding: 20px;
+    margin: 10px auto;
+  }
+
+  .cv-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cv-intro h1 {
+    font-size: 23px;
+  }
+
+  .cv-bio {
+    text-align: left;
+  }
+
 }
