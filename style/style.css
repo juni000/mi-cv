@@ -177,3 +177,76 @@ body {
   z-index: -1;
   pointer-events: none;
 }
+
+/* Línea de tiempo de formación */
+.timeline {
+  position: relative;
+  margin-top: 25px;
+  padding-left: 25px;
+}
+
+/* Línea vertical */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  bottom: 15px;
+  width: 2px;
+  background-color: #3b82f6;
+}
+
+/* Cada elemento */
+.timeline-item {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+/* Punto azul */
+.timeline-point {
+  position: absolute;
+  left: -25px;
+  top: 8px;
+  width: 14px;
+  height: 14px;
+  background-color: #3b82f6;
+  border-radius: 50%;
+  border: 3px solid #1e293b;
+  box-shadow: 0 0 8px #3b82f6;
+}
+
+/* Tarjeta */
+.timeline-content {
+  background-color: #1e293b;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 3px solid #3b82f6;
+  transition: 0.3s;
+}
+
+.timeline-content:hover {
+  transform: translateX(5px);
+  background-color: #29394f;
+}
+
+/* Título */
+.timeline-content h3 {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0 0 5px;
+}
+
+/* Universidad */
+.timeline-place {
+  color: #60a5fa;
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+/* Descripción */
+.timeline-description {
+  color: #cbd5e1;
+  font-size: 13px;
+  margin: 0;
+}
+
